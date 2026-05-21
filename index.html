@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yuuu-xian</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#0f0f0f;--surface:#1a1a1a;--text:#e0e0e0;--muted:#888;--accent:#64ffda;--border:#2a2a2a}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  .container{max-width:900px;margin:0 auto;padding:0 24px}
+  header{position:fixed;top:0;width:100%;background:rgba(15,15,15,.92);backdrop-filter:blur(12px);z-index:100;border-bottom:1px solid var(--border)}
+  nav{display:flex;justify-content:flex-end;gap:32px;padding:18px 24px;max-width:900px;margin:0 auto}
+  nav a{color:var(--muted);font-size:14px;transition:color .2s}
+  nav a:hover{color:var(--accent)}
+  section{padding:100px 0}
+  .hero{padding-top:180px;padding-bottom:120px}
+  .hero h1{font-size:clamp(40px,8vw,72px);font-weight:700;letter-spacing:-1px;line-height:1.1}
+  .hero .accent{color:var(--accent)}
+  .hero p{color:var(--muted);font-size:20px;margin-top:16px;max-width:500px}
+  .section-label{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}
+  h2{font-size:32px;font-weight:700;margin-bottom:40px;letter-spacing:-.5px}
+  .about p{color:var(--muted);font-size:17px;max-width:620px}
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px}
+  .skill-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:20px;text-align:center;font-size:14px;color:var(--muted);transition:border-color .3s,transform .3s}
+  .skill-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .project-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:28px;transition:border-color .3s,transform .3s}
+  .project-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .project-card h3{font-size:20px;margin-bottom:8px}
+  .project-card p{color:var(--muted);font-size:14px;margin-bottom:16px}
+  .project-card .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .project-card .tags span{background:rgba(100,255,218,.1);color:var(--accent);font-size:12px;padding:4px 10px;border-radius:12px}
+  .contact p{color:var(--muted);font-size:17px}
+  .contact a{font-size:24px;margin-right:20px}
+  .contact-links{margin-top:24px}
+  footer{text-align:center;padding:40px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+  @media(max-width:600px){nav{gap:20px;justify-content:center}section{padding:60px 0}.hero{padding-top:140px}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero container">
+  <p>Hi, I'm</p>
+  <h1><span class="accent">Yuuu-xian</span></h1>
+  <p>Builder. Learner. </p>
+</section>
+
+<section id="about" class="container">
+  <div class="section-label">About</div>
+  <h2>Who I am</h2>
+  <div class="about">
+    <p>插画家、设计师、创意工作者。专注于将想法转化为视觉作品和数字体验。<br>热爱开源，喜欢尝试新技术，追求简洁而有力的表达。</p>
+  </div>
+</section>
+
+<section id="skills" class="container">
+  <div class="section-label">Skills</div>
+  <h2>Things I use</h2>
+  <div class="skills-grid">
+    <div class="skill-card">Procreate</div>
+    <div class="skill-card">Adobe Illustrator</div>
+    <div class="skill-card">Figma</div>
+    <div class="skill-card">HTML / CSS</div>
+    <div class="skill-card">Git</div>
+    <div class="skill-card">Clip Studio Paint</div>
+  </div>
+</section>
+
+<section id="projects" class="container">
+  <div class="section-label">Projects</div>
+  <h2>Recent work</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Project One</h3>
+      <p>简短的项目描述，说明你做了什么、解决了什么问题。</p>
+      <div class="tags"><span>插画</span><span>视觉设计</span></div>
+    </div>
+    <div class="project-card">
+      <h3>Project Two</h3>
+      <p>第二个项目的介绍，突出关键成果或亮点。</p>
+      <div class="tags"><span>UI设计</span><span>Figma</span></div>
+    </div>
+    <div class="project-card">
+      <h3>Project Three</h3>
+      <p>第三个项目，可以是任何你想展示的东西。</p>
+      <div class="tags"><span>绘画</span><span>个人创作</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="container contact">
+  <div class="section-label">Contact</div>
+  <h2>Get in touch</h2>
+  <p>欢迎联系我，一起合作或聊聊天 </p>
+  <div class="contact-links">
+    <a href="https://github.com/Yuuu-xian" target="_blank">GitHub</a>
+    <a href="mailto:your-email@example.com">Email</a>
+  </div>
+</section>
+
+<footer class="container">
+  <p> 2026 Yuuu-xian</p>
+</footer>
+</body>
+</html>
